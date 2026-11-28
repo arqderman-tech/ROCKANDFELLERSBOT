@@ -1,6 +1,6 @@
 {
   "variacion_dia": 0.0,
-  "variacion_mes": 13.66,
+  "variacion_mes": 20860.43,
   "total_productos": 919,
   "locales": {
     "Orono": {
@@ -920,5 +920,5 @@
     "Vinos y Espumantes": "#8b5cf6",
     "Cocktails": "#0ea5e9"
   },
-  "fecha_actualizacion": "2026-11-27"
+  "fecha_actualizacion": "2026-11-28"
 }
