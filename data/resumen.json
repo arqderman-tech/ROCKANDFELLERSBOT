@@ -1,16 +1,16 @@
 {
-  "variacion_dia": 0.0,
-  "variacion_mes": -0.09,
+  "variacion_dia": -0.04,
+  "variacion_mes": -0.12,
   "total_productos": 919,
   "locales": {
     "Orono": {
       "total_productos": 460,
-      "variacion_dia": 0.0,
+      "variacion_dia": -0.04,
       "cartas": {
         "restaurante": {
           "label": "Restaurante",
           "total_productos": 138,
-          "variacion_dia": 0.0,
+          "variacion_dia": -0.13,
           "rubros": [
             {
               "rubro": "BEBIDAS SIN ALCOHOL",
@@ -84,9 +84,9 @@
             },
             {
               "rubro": "SUGERENCIAS DEL CHEF",
-              "variacion": 0.0,
+              "variacion": -17.46,
               "subieron": 0,
-              "bajaron": 0,
+              "bajaron": 1,
               "total": 1
             },
             {
@@ -475,12 +475,12 @@
     },
     "Savoy": {
       "total_productos": 459,
-      "variacion_dia": 0.0,
+      "variacion_dia": -0.04,
       "cartas": {
         "restaurante": {
           "label": "Restaurante",
           "total_productos": 138,
-          "variacion_dia": 0.0,
+          "variacion_dia": -0.13,
           "rubros": [
             {
               "rubro": "BEBIDAS SIN ALCOHOL",
@@ -554,9 +554,9 @@
             },
             {
               "rubro": "SUGERENCIAS DEL CHEF",
-              "variacion": 0.0,
+              "variacion": -17.46,
               "subieron": 0,
-              "bajaron": 0,
+              "bajaron": 1,
               "total": 1
             },
             {
@@ -920,5 +920,5 @@
     "Vinos y Espumantes": "#8b5cf6",
     "Cocktails": "#0ea5e9"
   },
-  "fecha_actualizacion": "2026-12-02"
+  "fecha_actualizacion": "2026-12-03"
 }
