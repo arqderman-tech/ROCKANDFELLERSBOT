@@ -1,18 +1,18 @@
 [
   {
     "nombre": "Sugerencia del Chef.-",
+    "local": "Orono",
+    "carta": "Restaurante",
+    "rubro": "SUGERENCIAS DEL CHEF",
+    "diff_pct": 20.63,
+    "precio_hoy": 38000.0
+  },
+  {
+    "nombre": "Sugerencia del Chef.-",
     "local": "Savoy",
     "carta": "Restaurante",
     "rubro": "SUGERENCIAS DEL CHEF",
     "diff_pct": 10.79,
     "precio_hoy": 34900.0
-  },
-  {
-    "nombre": "Sugerencia del Chef.-",
-    "local": "Orono",
-    "carta": "Restaurante",
-    "rubro": "SUGERENCIAS DEL CHEF",
-    "diff_pct": -17.46,
-    "precio_hoy": 26000.0
   }
 ]

@@ -1,5 +1,14 @@
 {
-  "Orono": [],
+  "Orono": [
+    {
+      "nombre": "Sugerencia del Chef.-",
+      "local": "Orono",
+      "carta": "Restaurante",
+      "rubro": "SUGERENCIAS DEL CHEF",
+      "diff_pct": 46.15,
+      "precio_hoy": 38000.0
+    }
+  ],
   "Alto Rosario": [],
   "Savoy": []
 }
